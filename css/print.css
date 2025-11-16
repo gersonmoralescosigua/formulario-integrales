@@ -1,0 +1,8 @@
+/* print.css - impresión limpia */
+@media print {
+  body { color: #000; background: #fff; }
+  nav, .sidebar, .nav-link, .btn, footer { display: none !important; }
+  .card { page-break-inside: avoid; }
+  #grid { margin: 0; }
+  .latex { font-size: 14pt; }
+}

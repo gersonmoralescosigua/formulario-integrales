@@ -1,0 +1,1721 @@
+[
+  {
+    "id": "1",
+    "title": "Integral - identidad básica",
+    "latex": "\\int du = u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Básicas y Exponenciales",
+    "tags": ["básica","constante"],
+    "description": "Integral de la diferencial simple.",
+    "examples": []
+  },
+  {
+    "id": "2",
+    "title": "Constante por diferencial",
+    "latex": "\\int a \\, du = au + C \\quad \\text{donde } a \\text{ es cualquier constante}",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Básicas y Exponenciales",
+    "tags": ["básica","constante"],
+    "description": "Integral de una constante multiplicada por la diferencial.",
+    "examples": []
+  },
+  {
+    "id": "3",
+    "title": "Linealidad de la integral",
+    "latex": "\\int [f(u) + g(u)] \\, du = \\int f(u) \\, du + \\int g(u) \\, du",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Básicas y Exponenciales",
+    "tags": ["propiedad","linealidad"],
+    "description": "Linealidad: la integral distribuye sobre la suma.",
+    "examples": []
+  },
+  {
+    "id": "4",
+    "title": "Regla de la potencia",
+    "latex": "\\int u^n \\, du = \\frac{u^{n+1}}{n+1} + C \\quad \\text{con } n \\neq -1",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Básicas y Exponenciales",
+    "tags": ["potencia","básica"],
+    "description": "Integral de una potencia $u^n$ con exponente $n$ distinto de $-1$.",
+    "examples": []
+  },
+  {
+    "id": "5",
+    "title": "Integral de $1/u$",
+    "latex": "\\int \\frac{du}{u} = \\ln|u| + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Básicas y Exponenciales",
+    "tags": ["log","básica"],
+    "description": "Integral de $\\frac{1}{u}$ que conduce al logaritmo natural.",
+    "examples": []
+  },
+  {
+    "id": "6",
+    "title": "Exponencial $a^u$",
+    "latex": "\\int a^u \\, du = \\frac{a^u}{\\ln a} + C \\quad \\text{donde } a > 0 \\text{ y } a \\neq 1",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Básicas y Exponenciales",
+    "tags": ["exponencial"],
+    "description": "Integral de una base $a$ elevada a $u$.",
+    "examples": []
+  },
+  {
+    "id": "7",
+    "title": "Exponencial natural $e^u$",
+    "latex": "\\int e^u \\, du = e^u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Básicas y Exponenciales",
+    "tags": ["e","exponencial"],
+    "description": "Integral de $e^u$ es $e^u$.",
+    "examples": []
+  },
+  {
+    "id": "8",
+    "title": "Integral seno",
+    "latex": "\\int \\sin u \\, du = -\\cos u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Trigonométricas",
+    "tags": ["seno","trigonométrica"],
+    "description": "Integral de $\\sin u$.",
+    "examples": []
+  },
+  {
+    "id": "9",
+    "title": "Integral coseno",
+    "latex": "\\int \\cos u \\, du = \\sin u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Trigonométricas",
+    "tags": ["coseno","trigonométrica"],
+    "description": "Integral de $\\cos u$.",
+    "examples": []
+  },
+  {
+    "id": "10",
+    "title": "Integral $\\sec^2 u$",
+    "latex": "\\int \\sec^2 u \\, du = \\tan u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Trigonométricas",
+    "tags": ["sec","tan","trigonométrica"],
+    "description": "Integral de $\\sec^2 u$.",
+    "examples": []
+  },
+  {
+    "id": "11",
+    "title": "Integral $\\csc^2 u$",
+    "latex": "\\int \\csc^2 u \\, du = -\\cot u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Trigonométricas",
+    "tags": ["csc","cot","trigonométrica"],
+    "description": "Integral de $\\csc^2 u$.",
+    "examples": []
+  },
+  {
+    "id": "12",
+    "title": "Integral $\\sec u \\tan u$",
+    "latex": "\\int \\sec u \\tan u \\, du = \\sec u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Trigonométricas",
+    "tags": ["sec","tan","trigonométrica"],
+    "description": "Integral de $\\sec u \\tan u$.",
+    "examples": []
+  },
+  {
+    "id": "13",
+    "title": "Integral $\\csc u \\cot u$",
+    "latex": "\\int \\csc u \\cot u \\, du = -\\csc u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Trigonométricas",
+    "tags": ["csc","cot","trigonométrica"],
+    "description": "Integral de $\\csc u \\cot u$.",
+    "examples": []
+  },
+  {
+    "id": "14",
+    "title": "Integral $\\tan u$",
+    "latex": "\\int \\tan u \\, du = \\ln |\\sec u| + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Trigonométricas",
+    "tags": ["tan","log","trigonométrica"],
+    "description": "Integral de $\\tan u$ (usa identidad con $\\sec u$).",
+    "examples": []
+  },
+  {
+    "id": "15",
+    "title": "Integral $\\cot u$",
+    "latex": "\\int \\cot u \\, du = \\ln |\\sin u| + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Trigonométricas",
+    "tags": ["cot","log","trigonométrica"],
+    "description": "Integral de $\\cot u$.",
+    "examples": []
+  },
+  {
+    "id": "16",
+    "title": "Integral $\\sec u$",
+    "latex": "\\int \\sec u \\, du = \\ln |\\sec u + \\tan u| + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Trigonométricas",
+    "tags": ["sec","log","trigonométrica"],
+    "description": "Integral de $\\sec u$.",
+    "examples": []
+  },
+  {
+    "id": "17",
+    "title": "Integral $\\csc u$",
+    "latex": "\\int \\csc u \\, du = \\ln |\\csc u - \\cot u| + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales Trigonométricas",
+    "tags": ["csc","log","trigonométrica"],
+    "description": "Integral de $\\csc u$.",
+    "examples": []
+  },
+  {
+    "id": "18",
+    "title": "Integral $\\frac{1}{\\sqrt{a^2 - u^2}}$",
+    "latex": "\\int \\frac{du}{\\sqrt{a^2 - u^2}} = \\sin^{-1}\\left(\\frac{u}{a}\\right) + C \\quad \\text{donde } a > 0",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales con funciones inversas e hiperbólicas",
+    "tags": ["inversa","arcsin"],
+    "description": "Integral que conduce a la función $\\arcsin$.",
+    "examples": []
+  },
+  {
+    "id": "19",
+    "title": "Integral $\\frac{1}{a^2 + u^2}$",
+    "latex": "\\int \\frac{du}{a^2 + u^2} = \\frac{1}{a} \\tan^{-1}\\left(\\frac{u}{a}\\right) + C \\quad \\text{donde } a \\neq 0",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales con funciones inversas e hiperbólicas",
+    "tags": ["inversa","arctan"],
+    "description": "Integral que conduce a la función $\\arctan$.",
+    "examples": []
+  },
+  {
+    "id": "20",
+    "title": "Integral $\\frac{1}{u\\sqrt{u^2 - a^2}}$",
+    "latex": "\\int \\frac{du}{u\\sqrt{u^2 - a^2}} = \\frac{1}{a} \\sec^{-1}\\left(\\frac{u}{a}\\right) + C \\quad \\text{donde } a > 0",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales con funciones inversas e hiperbólicas",
+    "tags": ["inversa","arcsec"],
+    "description": "Integral que conduce a la función $\\operatorname{arcsec}$.",
+    "examples": []
+  },
+  {
+    "id": "21",
+    "title": "Integral $\\sinh u$",
+    "latex": "\\int \\sinh u \\, du = \\cosh u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales con funciones inversas e hiperbólicas",
+    "tags": ["sinh","hiperbólica"],
+    "description": "Integral de $\\sinh u$.",
+    "examples": []
+  },
+  {
+    "id": "22",
+    "title": "Integral $\\cosh u$",
+    "latex": "\\int \\cosh u \\, du = \\sinh u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales con funciones inversas e hiperbólicas",
+    "tags": ["cosh","hiperbólica"],
+    "description": "Integral de $\\cosh u$.",
+    "examples": []
+  },
+  {
+    "id": "23",
+    "title": "Integral $\\operatorname{sech}^2 u$",
+    "latex": "\\int \\text{sech}^2 u \\, du = \\tanh u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales con funciones inversas e hiperbólicas",
+    "tags": ["sech","tanh","hiperbólica"],
+    "description": "Integral de $\\operatorname{sech}^2 u$.",
+    "examples": []
+  },
+  {
+    "id": "24",
+    "title": "Integral $\\operatorname{csch}^2 u$",
+    "latex": "\\int \\text{csch}^2 u \\, du = -\\coth u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales con funciones inversas e hiperbólicas",
+    "tags": ["csch","coth","hiperbólica"],
+    "description": "Integral de $\\operatorname{csch}^2 u$.",
+    "examples": []
+  },
+  {
+    "id": "25",
+    "title": "Integral $\\operatorname{sech} u \\tanh u$",
+    "latex": "\\int \\text{sech } u\\, \\tanh u \\, du = -\\text{sech } u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales con funciones inversas e hiperbólicas",
+    "tags": ["sech","tanh","hiperbólica"],
+    "description": "Integral de $\\operatorname{sech} u \\cdot \\tanh u$.",
+    "examples": []
+  },
+  {
+    "id": "26",
+    "title": "Integral $\\operatorname{csch} u \\coth u$",
+    "latex": "\\int \\text{csch } u\\, \\coth u \\, du = -\\text{csch } u + C",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales con funciones inversas e hiperbólicas",
+    "tags": ["csch","coth","hiperbólica"],
+    "description": "Integral de $\\operatorname{csch} u \\cdot \\coth u$.",
+    "examples": []
+  },
+  {
+    "id": "27",
+    "title": "Integral $\\frac{1}{\\sqrt{u^2 + a^2}}$",
+    "latex": "\\int \\frac{du}{\\sqrt{u^2 + a^2}} = \\sinh^{-1}\\left(\\frac{u}{a}\\right) + C = \\ln\\left(u + \\sqrt{u^2 + a^2}\\right) + C \\quad \\text{si } a > 0",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales con funciones inversas e hiperbólicas",
+    "tags": ["inversa","sinh^{-1}","log","hiperbólica"],
+    "description": "Integral que conduce a $\\operatorname{asinh}$ y logaritmo equivalente.",
+    "examples": []
+  },
+  {
+    "id": "28",
+    "title": "Integral $\\frac{1}{\\sqrt{u^2 - a^2}}$",
+    "latex": "\\int \\frac{du}{\\sqrt{u^2 - a^2}} = \\cosh^{-1}\\left(\\frac{u}{a}\\right) + C = \\ln\\left(u + \\sqrt{u^2 - a^2}\\right) + C \\quad \\text{si } u > a > 0",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales con funciones inversas e hiperbólicas",
+    "tags": ["inversa","cosh^{-1}","log","hiperbólica"],
+    "description": "Integral que conduce a $\\operatorname{acosh}$ y logaritmo equivalente (condición $u > a > 0$).",
+    "examples": []
+  },
+  {
+    "id": "29",
+    "title": "Integral $\\frac{1}{a^2 - u^2}$ (casos)",
+    "latex": "\\int \\frac{du}{a^2 - u^2} = \\begin{cases} \\frac{1}{a} \\tanh^{-1}\\left(\\frac{u}{a}\\right) + C & \\text{si } |u| < a \\\\[6pt] \\frac{1}{a} \\coth^{-1}\\left(\\frac{u}{a}\\right) + C & \\text{si } |u| > a \\\\[6pt] \\frac{1}{2a} \\ln\\left| \\frac{a+u}{a-u} \\right| + C & \\text{si } u \\neq \\pm a \\text{ y } a \\neq 0 \\end{cases}",
+    "category": "Fórmulas de Integración",
+    "subsection": "Integrales con funciones inversas e hiperbólicas",
+    "tags": ["inversa","casos","log"],
+    "description": "Integral con varios casos según el dominio de $u$ respecto a $a$.",
+    "examples": []
+  },
+  {
+    "id": "30",
+    "title": "Trigonometría de ángulo recto — seno / cosecante",
+    "latex": "\\sin \\theta = \\frac{\\text{op}}{\\text{hip}} \\quad \\csc \\theta = \\frac{\\text{hip}}{\\text{op}}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Trigonometría de Ángulo Recto (con triángulo)",
+    "tags": ["seno","cosecante","triángulo"],
+    "description": "Relaciones $\\sin \\theta$ y $\\csc \\theta$ en un triángulo rectángulo (op = cateto opuesto, hip = hipotenusa).",
+    "examples": []
+  },
+  {
+    "id": "31",
+    "title": "Trigonometría de ángulo recto — coseno / secante",
+    "latex": "\\cos \\theta = \\frac{\\text{ady}}{\\text{hip}} \\quad \\sec \\theta = \\frac{\\text{hip}}{\\text{ady}}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Trigonometría de Ángulo Recto (con triángulo)",
+    "tags": ["coseno","secante","triángulo"],
+    "description": "Relaciones $\\cos \\theta$ y $\\sec \\theta$ en un triángulo rectángulo (ady = cateto adyacente).",
+    "examples": []
+  },
+  {
+    "id": "32",
+    "title": "Trigonometría de ángulo recto — tangente / cotangente",
+    "latex": "\\tan \\theta = \\frac{\\text{op}}{\\text{ady}} \\quad \\cot \\theta = \\frac{\\text{ady}}{\\text{op}}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Trigonometría de Ángulo Recto (con triángulo)",
+    "tags": ["tan","cot","triángulo"],
+    "description": "Relaciones $\\tan \\theta$ y $\\cot \\theta$ en un triángulo rectángulo.",
+    "examples": []
+  },
+  {
+    "id": "33",
+    "title": "Funciones trigonométricas — coordenadas (seno / cosecante)",
+    "latex": "\\sin \\theta = \\frac{y}{r} \\quad \\csc \\theta = \\frac{r}{y}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Funciones Trigonométricas (Coordenadas)",
+    "tags": ["seno","coordenadas"],
+    "description": "Definición de $\\sin \\theta$ y $\\csc \\theta$ en coordenadas cartesianas ($r$ = hipotenusa / distancia al origen).",
+    "examples": []
+  },
+  {
+    "id": "34",
+    "title": "Funciones trigonométricas — coordenadas (coseno / secante)",
+    "latex": "\\cos \\theta = \\frac{x}{r} \\quad \\sec \\theta = \\frac{r}{x}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Funciones Trigonométricas (Coordenadas)",
+    "tags": ["coseno","coordenadas"],
+    "description": "Definición de $\\cos \\theta$ y $\\sec \\theta$ en coordenadas cartesianas.",
+    "examples": []
+  },
+  {
+    "id": "35",
+    "title": "Funciones trigonométricas — coordenadas (tangente / cotangente)",
+    "latex": "\\tan \\theta = \\frac{y}{x} \\quad \\cot \\theta = \\frac{x}{y}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Funciones Trigonométricas (Coordenadas)",
+    "tags": ["tan","coordenadas"],
+    "description": "Definición de $\\tan \\theta$ y $\\cot \\theta$ en coordenadas cartesianas.",
+    "examples": []
+  },
+  {
+    "id": "36",
+    "title": "Identidad — $\\csc$ y $\\sec$ recíprocas",
+    "latex": "\\csc \\theta = \\frac{1}{\\sin \\theta} \\quad \\sec \\theta = \\frac{1}{\\cos \\theta}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Identidades Fundamentales",
+    "tags": ["identidad","reciproca"],
+    "description": "Recíprocas: $\\csc \\theta$ y $\\sec \\theta$ se definen como inversas multiplicativas de $\\sin \\theta$ y $\\cos \\theta$.",
+    "examples": []
+  },
+  {
+    "id": "37",
+    "title": "Identidad — $\\tan$ y $\\cot$ por $\\sin/\\cos$",
+    "latex": "\\tan \\theta = \\frac{\\sin \\theta}{\\cos \\theta} \\quad \\cot \\theta = \\frac{\\cos \\theta}{\\sin \\theta}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Identidades Fundamentales",
+    "tags": ["identidad","tan","cot"],
+    "description": "Relación de $\\tan \\theta$ y $\\cot \\theta$ con $\\sin \\theta$ y $\\cos \\theta$.",
+    "examples": []
+  },
+  {
+    "id": "38",
+    "title": "Identidad — $\\cot$ recíproca de $\\tan$",
+    "latex": "\\cot \\theta = \\frac{1}{\\tan \\theta}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Identidades Fundamentales",
+    "tags": ["identidad","cot"],
+    "description": "$\\cot \\theta$ es el recíproco de $\\tan \\theta$.",
+    "examples": []
+  },
+  {
+    "id": "39",
+    "title": "Identidad pitagórica",
+    "latex": "\\sin^2 \\theta + \\cos^2 \\theta = 1",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Identidades Fundamentales",
+    "tags": ["pitagórica","identidad"],
+    "description": "Identidad trigonométrica fundamental: $\\sin^2 \\theta + \\cos^2 \\theta = 1$.",
+    "examples": []
+  },
+  {
+    "id": "40",
+    "title": "Identidad — $\\tan$ y $\\sec$",
+    "latex": "1 + \\tan^2 \\theta = \\sec^2 \\theta",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Identidades Fundamentales",
+    "tags": ["tan","sec","identidad"],
+    "description": "Relación entre $\\tan \\theta$ y $\\sec \\theta$: $1 + \\tan^2 \\theta = \\sec^2 \\theta$.",
+    "examples": []
+  },
+  {
+    "id": "41",
+    "title": "Identidad — $\\cot$ y $\\csc$",
+    "latex": "1 + \\cot^2 \\theta = \\csc^2 \\theta",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Identidades Fundamentales",
+    "tags": ["cot","csc","identidad"],
+    "description": "Relación entre $\\cot \\theta$ y $\\csc \\theta$: $1 + \\cot^2 \\theta = \\csc^2 \\theta$.",
+    "examples": []
+  },
+  {
+    "id": "42",
+    "title": "Identidad — $\\sin$ y $\\cos$ (paridad)",
+    "latex": "\\sin(-\\theta) = -\\sin \\theta \\quad \\cos(-\\theta) = \\cos \\theta",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Identidades Fundamentales",
+    "tags": ["paridad","seno","coseno"],
+    "description": "$\\sin$ es función impar; $\\cos$ es función par.",
+    "examples": []
+  },
+  {
+    "id": "43",
+    "title": "Identidad — $\\tan$ impar",
+    "latex": "\\tan(-\\theta) = -\\tan \\theta",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Identidades Fundamentales",
+    "tags": ["paridad","tan"],
+    "description": "$\\tan$ es función impar.",
+    "examples": []
+  },
+  {
+    "id": "44",
+    "title": "Identidad — cofunciones ($\\sin/\\cos$)",
+    "latex": "\\sin\\left(\\frac{\\pi}{2} - \\theta\\right) = \\cos \\theta \\quad \\cos\\left(\\frac{\\pi}{2} - \\theta\\right) = \\sin \\theta",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Identidades Fundamentales",
+    "tags": ["cofuncion","seno","coseno"],
+    "description": "Relaciones de cofunción entre $\\sin$ y $\\cos$.",
+    "examples": []
+  },
+  {
+    "id": "45",
+    "title": "Identidad — cofunción de $\\tan/\\cot$",
+    "latex": "\\tan\\left(\\frac{\\pi}{2} - \\theta\\right) = \\cot \\theta",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Identidades Fundamentales",
+    "tags": ["cofuncion","tan","cot"],
+    "description": "Relación de cofunción entre $\\tan$ y $\\cot$.",
+    "examples": []
+  },
+  {
+    "id": "46",
+    "title": "Ángulo doble — $\\sin$",
+    "latex": "\\sin 2x = 2 \\sin x \\cos x",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Fórmulas del Ángulo Doble y Ángulo Medio",
+    "tags": ["doble","seno"],
+    "description": "Fórmula del $\\sin$ para ángulo doble: $\\sin 2x = 2 \\sin x \\cos x$.",
+    "examples": []
+  },
+  {
+    "id": "47",
+    "title": "Ángulo doble — $\\cos$ (formas)",
+    "latex": "\\cos 2x = \\cos^2 x - \\sin^2 x = 2 \\cos^2 x - 1 = 1 - 2 \\sin^2 x",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Fórmulas del Ángulo Doble y Ángulo Medio",
+    "tags": ["doble","coseno"],
+    "description": "Varias formas equivalentes de la identidad del $\\cos$ doble.",
+    "examples": []
+  },
+  {
+    "id": "48",
+    "title": "Ángulo doble — $\\tan$",
+    "latex": "\\tan 2x = \\frac{2 \\tan x}{1 - \\tan^2 x}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Fórmulas del Ángulo Doble y Ángulo Medio",
+    "tags": ["doble","tan"],
+    "description": "Fórmula de la $\\tan$ para ángulo doble: $\\tan 2x = \\frac{2 \\tan x}{1 - \\tan^2 x}$.",
+    "examples": []
+  },
+  {
+    "id": "49",
+    "title": "Ángulo medio — $\\sin^2$",
+    "latex": "\\sin^2 x = \\frac{1 - \\cos 2x}{2}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Fórmulas del Ángulo Doble y Ángulo Medio",
+    "tags": ["mitad","seno^2"],
+    "description": "Fórmula del ángulo medio para $\\sin^2 x$: $\\sin^2 x = \\frac{1 - \\cos 2x}{2}$.",
+    "examples": []
+  },
+  {
+    "id": "50",
+    "title": "Ángulo medio — $\\cos^2$",
+    "latex": "\\cos^2 x = \\frac{1 + \\cos 2x}{2}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Fórmulas del Ángulo Doble y Ángulo Medio",
+    "tags": ["mitad","coseno^2"],
+    "description": "Fórmula del ángulo medio para $\\cos^2 x$: $\\cos^2 x = \\frac{1 + \\cos 2x}{2}$.",
+    "examples": []
+  },
+  {
+    "id": "51",
+    "title": "Sustitución trig. — $\\sqrt{a^2 - x^2}$",
+    "latex": "\\sqrt{a^2 - x^2} \\quad\\text{con}\\quad x = a \\sin \\theta, \\quad -\\frac{\\pi}{2} \\le \\theta \\le \\frac{\\pi}{2}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Tabla de Sustituciones Trigonométricas",
+    "tags": ["sustitución","sqrt","sin"],
+    "description": "Sustitución recomendada para expresiones con $\\sqrt{a^2 - x^2}$. Identidad asociada: $1-\\sin^2\\theta = \\cos^2\\theta$.",
+    "examples": []
+  },
+  {
+    "id": "52",
+    "title": "Sustitución trig. — $\\sqrt{a^2 + x^2}$",
+    "latex": "\\sqrt{a^2 + x^2} \\quad\\text{con}\\quad x = a \\tan \\theta, \\quad -\\frac{\\pi}{2} < \\theta < \\frac{\\pi}{2}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Tabla de Sustituciones Trigonométricas",
+    "tags": ["sustitución","sqrt","tan"],
+    "description": "Sustitución recomendada para expresiones con $\\sqrt{a^2 + x^2}$. Identidad asociada: $1+\\tan^2\\theta = \\sec^2\\theta$.",
+    "examples": []
+  },
+  {
+    "id": "53",
+    "title": "Sustitución trig. — $\\sqrt{x^2 - a^2}$",
+    "latex": "\\sqrt{x^2 - a^2} \\quad\\text{con}\\quad x = a \\sec \\theta, \\quad 0 \\le \\theta < \\frac{\\pi}{2} \\text{ o } \\pi \\le \\theta < \\frac{3\\pi}{2}",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Tabla de Sustituciones Trigonométricas",
+    "tags": ["sustitución","sqrt","sec"],
+    "description": "Sustitución recomendada para expresiones con $\\sqrt{x^2 - a^2}$. Identidad asociada: $\\sec^2\\theta - 1 = \\tan^2\\theta$.",
+    "examples": []
+  },{
+    "id": "1",
+    "title": "Integración por partes",
+    "latex": "\\int u~dv=uv-\\int v~du",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["Formas básicas (1-20)", "integral"],
+    "description": "Forma básica: $\\int u~dv=uv-\\int v~du$",
+    "examples": []
+  },
+  {
+    "id": "2",
+    "title": "Integral de potencia",
+    "latex": "\\int u^{n}du=\\frac{u^{n+1}}{n+1}+C, n\\ne-1",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["potencia", "integral"],
+    "description": "Integral de potencia $(n \\neq -1)$",
+    "examples": []
+  },
+  {
+    "id": "3",
+    "title": "Integral de 1/u",
+    "latex": "\\int\\frac{du}{u}=\\ln|u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["log", "integral"],
+    "description": "Integral de $1/u$ (logaritmo natural)",
+    "examples": []
+  },
+  {
+    "id": "4",
+    "title": "Integral exponencial",
+    "latex": "\\int e^{u}du=e^{u}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["exponencial", "integral"],
+    "description": "Integral de la función exponencial",
+    "examples": []
+  },
+  {
+    "id": "5",
+    "title": "Integral de b^u",
+    "latex": "\\int b^{u}du=\\frac{b^{u}}{\\ln b}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["exponencial", "base b"],
+    "description": "Integral de $b^{u}$ $(b>0, b\\neq1)$",
+    "examples": []
+  },
+  {
+    "id": "6",
+    "title": "Integral de sen u",
+    "latex": "\\int \\text{sen}~u~du=-\\text{cos}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["sen", "trigonometrica"],
+    "description": "Integral de sen $u$ (notación 'sen')",
+    "examples": []
+  },
+  {
+    "id": "7",
+    "title": "Integral de cos u",
+    "latex": "\\int \\text{cos}~u~du=\\text{sen}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["cos", "trigonometrica"],
+    "description": "Integral de cos $u$ (notación 'cos'/'sen')",
+    "examples": []
+  },
+  {
+    "id": "8",
+    "title": "Integral de sec² u",
+    "latex": "\\int \\text{sec}^{2}u~du=\\text{tan}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["sec", "tan"],
+    "description": "Integral de $\\text{sec}^{2}u = \\text{tan} u + C$",
+    "examples": []
+  },
+  {
+    "id": "9",
+    "title": "Integral de csc² u",
+    "latex": "\\int \\text{csc}^{2}u~du=-\\text{cot}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["csc", "cot"],
+    "description": "Integral de $\\text{csc}^{2}u = -\\text{cot} u + C$",
+    "examples": []
+  },
+  {
+    "id": "10",
+    "title": "Integral de sec u tan u",
+    "latex": "\\int \\text{sec}~u~\\text{tan}~u~du=\\text{sec}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["sec", "tan"],
+    "description": "Integral de sec $u$ · tan $u$",
+    "examples": []
+  },
+  {
+    "id": "11",
+    "title": "Integral de csc u cot u",
+    "latex": "\\int \\text{csc}~u~\\text{cot}~u~du=-\\text{csc}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["csc", "cot"],
+    "description": "Integral de csc $u$ · cot $u$",
+    "examples": []
+  },
+  {
+    "id": "12",
+    "title": "Integral de tan u",
+    "latex": "\\int \\text{tan}~u~du=\\ln|\\text{sec}~u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["tan", "log"],
+    "description": "Integral de tan $u$ (log con sec)",
+    "examples": []
+  },
+  {
+    "id": "13",
+    "title": "Integral de cot u",
+    "latex": "\\int \\text{cot}~u~du=\\ln|\\text{sen}~u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["cot", "log"],
+    "description": "Integral de cot $u$ (log con sen)",
+    "examples": []
+  },
+  {
+    "id": "14",
+    "title": "Integral de sec u",
+    "latex": "\\int \\text{sec}~u~du=\\ln|\\text{sec}~u+\\text{tan}~u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["sec", "log"],
+    "description": "Integral de sec $u$ (log con sec+tan)",
+    "examples": []
+  },
+  {
+    "id": "15",
+    "title": "Integral de csc u",
+    "latex": "\\int \\text{csc}~u~du=\\ln|\\text{csc}~u-\\text{cot}~u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["csc", "log"],
+    "description": "Integral de csc $u$ (log con csc-cot)",
+    "examples": []
+  },
+  {
+    "id": "16",
+    "title": "Integral con arcsen",
+    "latex": "\\int\\frac{du}{\\sqrt{a^{2}-u^{2}}}=\\text{sen}^{-1}\\frac{u}{a}+C, a>0",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["arcsin", "inversa"],
+    "description": "Integral que conduce a $\\text{sen}^{-1}(u/a)$",
+    "examples": []
+  },
+  {
+    "id": "17",
+    "title": "Integral con arctan",
+    "latex": "\\int\\frac{du}{a^{2}+u^{2}}=\\frac{1}{a}\\text{tan}^{-1}\\frac{u}{a}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["arctan", "inversa"],
+    "description": "Integral que conduce a $\\text{tan}^{-1}(u/a)$",
+    "examples": []
+  },
+  {
+    "id": "18",
+    "title": "Integral con arcsec",
+    "latex": "\\int\\frac{du}{u\\sqrt{u^{2}-a^{2}}}=\\frac{1}{a}\\text{sec}^{-1}\\frac{u}{a}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["arcsec", "inversa"],
+    "description": "Integral que conduce a $\\text{sec}^{-1}(u/a)$",
+    "examples": []
+  },
+  {
+    "id": "19",
+    "title": "Integral racional con log",
+    "latex": "\\int\\frac{du}{a^{2}-u^{2}}=\\frac{1}{2a}\\ln\\left|\\frac{u+a}{u-a}\\right|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["log", "racional"],
+    "description": "Integral racional con logaritmo",
+    "examples": []
+  },
+  {
+    "id": "20",
+    "title": "Integral racional variación",
+    "latex": "\\int\\frac{du}{u^{2}-a^{2}}=\\frac{1}{2a}\\ln\\left|\\frac{u-a}{u+a}\\right|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas básicas (1-20)",
+    "tags": ["log", "racional"],
+    "description": "Integral racional con logaritmo (variación)",
+    "examples": []
+  },
+  {
+    "id": "21",
+    "title": "Integral de √(a²+u²)",
+    "latex": "\\int\\sqrt{a^{2}+u^{2}}\\,du=\\frac{u}{2}\\sqrt{a^{2}+u^{2}}+\\frac{a^{2}}{2}\\ln\\left(u+\\sqrt{a^{2}+u^{2}}\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²+u²), a>0 (21-29)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $\\sqrt{a^{2}+u^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "22",
+    "title": "Integral de u²√(a²+u²)",
+    "latex": "\\int u^{2}\\sqrt{a^{2}+u^{2}}\\,du=\\frac{u}{8}(a^{2}+2u^{2})\\sqrt{a^{2}+u^{2}}-\\frac{a^{4}}{8}\\ln\\left(u+\\sqrt{a^{2}+u^{2}}\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²+u²), a>0 (21-29)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $u^{2}\\sqrt{a^{2}+u^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "23",
+    "title": "Integral de √(a²+u²)/u",
+    "latex": "\\int\\frac{\\sqrt{a^{2}+u^{2}}}{u}\\,du=\\sqrt{a^{2}+u^{2}}-a\\ln\\left|\\frac{a+\\sqrt{a^{2}+u^{2}}}{u}\\right|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²+u²), a>0 (21-29)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $\\sqrt{a^{2}+u^{2}}/u$",
+    "examples": []
+  },
+  {
+    "id": "24",
+    "title": "Integral de √(a²+u²)/u²",
+    "latex": "\\int\\frac{\\sqrt{a^{2}+u^{2}}}{u^{2}}\\,du=-\\frac{\\sqrt{a^{2}+u^{2}}}{u}+\\ln\\left(u+\\sqrt{a^{2}+u^{2}}\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²+u²), a>0 (21-29)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $\\sqrt{a^{2}+u^{2}}/u^{2}$",
+    "examples": []
+  },
+  {
+    "id": "25",
+    "title": "Integral de 1/√(a²+u²)",
+    "latex": "\\int\\frac{du}{\\sqrt{a^{2}+u^{2}}}=\\ln\\left(u+\\sqrt{a^{2}+u^{2}}\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²+u²), a>0 (21-29)",
+    "tags": ["sqrt", "log"],
+    "description": "Integral de $1/\\sqrt{a^{2}+u^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "26",
+    "title": "Integral de u²/√(a²+u²)",
+    "latex": "\\int\\frac{u^{2}du}{\\sqrt{a^{2}+u^{2}}}=\\frac{u}{2}\\sqrt{a^{2}+u^{2}}-\\frac{a^{2}}{2}\\ln\\left(u+\\sqrt{a^{2}+u^{2}}\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²+u²), a>0 (21-29)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $u^{2}/\\sqrt{a^{2}+u^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "27",
+    "title": "Integral con log y raíz",
+    "latex": "\\int\\frac{du}{u\\sqrt{a^{2}+u^{2}}}=-\\frac{1}{a}\\ln\\left|\\frac{\\sqrt{a^{2}+u^{2}}+a}{u}\\right|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²+u²), a>0 (21-29)",
+    "tags": ["sqrt", "log"],
+    "description": "Integral que combina log y raíz",
+    "examples": []
+  },
+  {
+    "id": "28",
+    "title": "Integral con u² en denominador",
+    "latex": "\\int\\frac{du}{u^{2}\\sqrt{a^{2}+u^{2}}}=-\\frac{\\sqrt{a^{2}+u^{2}}}{a^{2}u}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²+u²), a>0 (21-29)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral con $u^{2}$ en denominador y raíz",
+    "examples": []
+  },
+  {
+    "id": "29",
+    "title": "Integral de potencia negativa",
+    "latex": "\\int\\frac{du}{(a^{2}+u^{2})^{3/2}}=\\frac{u}{a^{2}\\sqrt{a^{2}+u^{2}}}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²+u²), a>0 (21-29)",
+    "tags": ["potencia", "sqrt"],
+    "description": "Integral de potencia negativa de $(a^{2}+u^{2})$",
+    "examples": []
+  },
+  {
+    "id": "30",
+    "title": "Integral de √(a²-u²)",
+    "latex": "\\int\\sqrt{a^{2}-u^{2}}\\,du=\\frac{u}{2}\\sqrt{a^{2}-u^{2}}+\\frac{a^{2}}{2}\\text{sen}^{-1}\\frac{u}{a}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²-u²), a>0 (30-38)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $\\sqrt{a^{2}-u^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "31",
+    "title": "Integral con u²√(a²-u²)",
+    "latex": "\\int u^{2}\\sqrt{a^{2}-u^{2}}\\,du=\\frac{u}{8}(2u^{2}-a^{2})\\sqrt{a^{2}-u^{2}}+\\frac{a^{4}}{8}\\text{sen}^{-1}\\frac{u}{a}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²-u²), a>0 (30-38)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral con $u^{2}\\sqrt{a^{2}-u^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "32",
+    "title": "Integral de √(a²-u²)/u",
+    "latex": "\\int\\frac{\\sqrt{a^{2}-u^{2}}}{u}\\,du=\\sqrt{a^{2}-u^{2}}-a\\ln\\left|\\frac{a+\\sqrt{a^{2}-u^{2}}}{u}\\right|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²-u²), a>0 (30-38)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $\\sqrt{a^{2}-u^{2}}/u$",
+    "examples": []
+  },
+  {
+    "id": "33",
+    "title": "Integral de √(a²-u²)/u²",
+    "latex": "\\int\\frac{\\sqrt{a^{2}-u^{2}}}{u^{2}}\\,du=-\\frac{1}{u}\\sqrt{a^{2}-u^{2}}-\\text{sen}^{-1}\\frac{u}{a}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²-u²), a>0 (30-38)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $\\sqrt{a^{2}-u^{2}}/u^{2}$",
+    "examples": []
+  },
+  {
+    "id": "34",
+    "title": "Integral de u²/√(a²-u²)",
+    "latex": "\\int\\frac{u^{2}du}{\\sqrt{a^{2}-u^{2}}}=-\\frac{u}{2}\\sqrt{a^{2}-u^{2}}+\\frac{a^{2}}{2}\\text{sen}^{-1}\\frac{u}{a}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²-u²), a>0 (30-38)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $u^{2}/\\sqrt{a^{2}-u^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "35",
+    "title": "Integral con log y raíz (resta)",
+    "latex": "\\int\\frac{du}{u\\sqrt{a^{2}-u^{2}}}=-\\frac{1}{a}\\ln\\left|\\frac{a+\\sqrt{a^{2}-u^{2}}}{u}\\right|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²-u²), a>0 (30-38)",
+    "tags": ["sqrt", "log"],
+    "description": "Integral que combina log y raíz (resta)",
+    "examples": []
+  },
+  {
+    "id": "36",
+    "title": "Integral de 1/(u²√(a²-u²))",
+    "latex": "\\int\\frac{du}{u^{2}\\sqrt{a^{2}-u^{2}}}=-\\frac{1}{a^{2}u}\\sqrt{a^{2}-u^{2}}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²-u²), a>0 (30-38)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $1/(u^{2}\\sqrt{a^{2}-u^{2}})$",
+    "examples": []
+  },
+  {
+    "id": "37",
+    "title": "Integral de (a²-u²)^(3/2)",
+    "latex": "\\int(a^{2}-u^{2})^{3/2}\\,du=-\\frac{u}{8}(2u^{2}-5a^{2})\\sqrt{a^{2}-u^{2}}+\\frac{3a^{4}}{8}\\text{sen}^{-1}\\frac{u}{a}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²-u²), a>0 (30-38)",
+    "tags": ["potencia", "sqrt"],
+    "description": "Integral de $(a^{2}-u^{2})^{3/2}$",
+    "examples": []
+  },
+  {
+    "id": "38",
+    "title": "Integral de 1/(a²-u²)^(3/2)",
+    "latex": "\\int\\frac{du}{(a^{2}-u^{2})^{3/2}}=\\frac{u}{a^{2}\\sqrt{a^{2}-u^{2}}}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(a²-u²), a>0 (30-38)",
+    "tags": ["potencia", "sqrt"],
+    "description": "Integral de $1/(a^{2}-u^{2})^{3/2}$",
+    "examples": []
+  },
+  {
+    "id": "39",
+    "title": "Integral de u²√(u²-a²)",
+    "latex": "\\int u^{2}\\sqrt{u^{2}-a^{2}}\\,du=\\frac{u}{8}(2u^{2}-a^{2})\\sqrt{u^{2}-a^{2}}-\\frac{a^{4}}{8}\\ln|u+\\sqrt{u^{2}-a^{2}}|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(u²-a²), a>0 (39-46)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $u^{2}\\sqrt{u^{2}-a^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "40",
+    "title": "Integral con arccos y raíz",
+    "latex": "\\int\\frac{\\sqrt{u^{2}-a^{2}}}{u}\\,du=\\sqrt{u^{2}-a^{2}}-a\\cos^{-1}\\frac{a}{|u|}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(u²-a²), a>0 (39-46)",
+    "tags": ["arccos", "sqrt"],
+    "description": "Integral que incluye arccos y raíz",
+    "examples": []
+  },
+  {
+    "id": "41",
+    "title": "Integral de √(u²-a²)/u²",
+    "latex": "\\int\\frac{\\sqrt{u^{2}-a^{2}}}{u^{2}}\\,du=-\\frac{\\sqrt{u^{2}-a^{2}}}{u}+\\ln|u+\\sqrt{u^{2}-a^{2}}|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(u²-a²), a>0 (39-46)",
+    "tags": ["sqrt", "log"],
+    "description": "Integral de $\\sqrt{u^{2}-a^{2}}/u^{2}$",
+    "examples": []
+  },
+  {
+    "id": "42",
+    "title": "Integral de 1/√(u²-a²)",
+    "latex": "\\int\\frac{du}{\\sqrt{u^{2}-a^{2}}}=\\ln|u+\\sqrt{u^{2}-a^{2}}|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(u²-a²), a>0 (39-46)",
+    "tags": ["sqrt", "log"],
+    "description": "Integral estándar de $1/\\sqrt{u^{2}-a^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "43",
+    "title": "Integral de u²/√(u²-a²)",
+    "latex": "\\int\\frac{u^{2}du}{\\sqrt{u^{2}-a^{2}}}=\\frac{u}{2}\\sqrt{u^{2}-a^{2}}+\\frac{a^{2}}{2}\\ln|u+\\sqrt{u^{2}-a^{2}}|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(u²-a²), a>0 (39-46)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $u^{2}/\\sqrt{u^{2}-a^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "44",
+    "title": "Integral de 1/(u²√(u²-a²))",
+    "latex": "\\int\\frac{du}{u^{2}\\sqrt{u^{2}-a^{2}}}=\\frac{\\sqrt{u^{2}-a^{2}}}{a^{2}u}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(u²-a²), a>0 (39-46)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $1/(u^{2}\\sqrt{u^{2}-a^{2}})$",
+    "examples": []
+  },
+  {
+    "id": "45",
+    "title": "Integral de 1/(u²-a²)^(3/2)",
+    "latex": "\\int\\frac{du}{(u^{2}-a^{2})^{3/2}}=-\\frac{u}{a^{2}\\sqrt{u^{2}-a^{2}}}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(u²-a²), a>0 (39-46)",
+    "tags": ["potencia", "sqrt"],
+    "description": "Integral de $1/(u^{2}-a^{2})^{3/2}$",
+    "examples": []
+  },
+  {
+    "id": "46",
+    "title": "Integral racional u/(a+bu)",
+    "latex": "\\int\\frac{u\\,du}{a+bu}=\\frac{1}{b^{2}}(a+bu-a\\ln|a+bu|)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["a+bu", "racional"],
+    "description": "Integral racional: $u/(a+bu)$",
+    "examples": []
+  },
+  {
+    "id": "47",
+    "title": "Integral de polinomio sobre lineal",
+    "latex": "\\int\\frac{u^{2}du}{a+bu}=\\frac{1}{2b^{3}}\\left[(a+bu)^{2}-4a(a+bu)+2a^{2}\\ln|a+bu|\\right]+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["a+bu", "racional"],
+    "description": "Integral de polinomio sobre lineal",
+    "examples": []
+  },
+  {
+    "id": "48",
+    "title": "Integral parcial fraccional",
+    "latex": "\\int\\frac{du}{u(a+bu)}=\\frac{1}{a}\\ln\\left|\\frac{u}{a+bu}\\right|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["log", "racional"],
+    "description": "Integral parcial fraccional con logaritmo",
+    "examples": []
+  },
+  {
+    "id": "49",
+    "title": "Integral con u² en denominador y log",
+    "latex": "\\int\\frac{du}{u^{2}(a+bu)}=-\\frac{1}{au}+\\frac{b}{a^{2}}\\ln\\left|\\frac{a+bu}{u}\\right|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["log", "racional"],
+    "description": "Integral con $u^{2}$ en denominador y log",
+    "examples": []
+  },
+  {
+    "id": "50",
+    "title": "Integral con denominador al cuadrado",
+    "latex": "\\int\\frac{u\\,du}{(a+bu)^{2}}=\\frac{a}{b^{2}(a+bu)}+\\frac{1}{b^{2}}\\ln|a+bu|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["a+bu", "racional"],
+    "description": "Integral con denominador al cuadrado",
+    "examples": []
+  },
+  {
+    "id": "51",
+    "title": "Integral fraccional con denominador cuadrado",
+    "latex": "\\int\\frac{du}{u(a+bu)^{2}}=\\frac{1}{a(a+bu)}-\\frac{1}{a^{2}}\\ln\\left|\\frac{a+bu}{u}\\right|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["a+bu", "log"],
+    "description": "Integral fraccional con denominador cuadrado",
+    "examples": []
+  },
+  {
+    "id": "52",
+    "title": "Integral de u²/(a+bu)²",
+    "latex": "\\int\\frac{u^{2}du}{(a+bu)^{2}}=\\frac{1}{b^{3}}\\left(a+bu-\\frac{a^{2}}{a+bu}-2a\\ln|a+bu|\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["a+bu", "racional"],
+    "description": "Integral de $u^{2}/(a+bu)^{2}$",
+    "examples": []
+  },
+  {
+    "id": "53",
+    "title": "Integral con raíz de expresión lineal",
+    "latex": "\\int u\\sqrt{a+bu}\\,du=\\frac{2}{15b^{2}}(3bu-2a)(a+bu)^{3/2}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["sqrt", "a+bu"],
+    "description": "Integral con raíz de expresión lineal",
+    "examples": []
+  },
+  {
+    "id": "54",
+    "title": "Integral de u/√(a+bu)",
+    "latex": "\\int\\frac{u\\,du}{\\sqrt{a+bu}}=\\frac{2}{3b^{2}}(bu-2a)\\sqrt{a+bu}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["sqrt", "a+bu"],
+    "description": "Integral de $u/\\sqrt{a+bu}$",
+    "examples": []
+  },
+  {
+    "id": "55",
+    "title": "Integral de u²/√(a+bu)",
+    "latex": "\\int\\frac{u^{2}du}{\\sqrt{a+bu}}=\\frac{2}{15b^{3}}(8a^{2}+3b^{2}u^{2}-4abu)\\sqrt{a+bu}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["sqrt", "a+bu"],
+    "description": "Integral de $u^{2}/\\sqrt{a+bu}$",
+    "examples": []
+  },
+  {
+    "id": "56",
+    "title": "Integral con logaritmo y raíces",
+    "latex": "\\int\\frac{du}{u\\sqrt{a+bu}}=\\frac{1}{\\sqrt{a}}\\ln\\left|\\frac{\\sqrt{a+bu}-\\sqrt{a}}{\\sqrt{a+bu}+\\sqrt{a}}\\right|+C, a>0",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["sqrt", "log"],
+    "description": "Integral con logaritmo y raíces $(a>0)$",
+    "examples": []
+  },
+  {
+    "id": "57",
+    "title": "Relación para √(a+bu)/u",
+    "latex": "\\int\\frac{\\sqrt{a+bu}}{u}\\,du=2\\sqrt{a+bu}+a\\int\\frac{du}{u\\sqrt{a+bu}}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["sqrt", "a+bu"],
+    "description": "Relación para integrar $\\sqrt{a+bu}/u$",
+    "examples": []
+  },  {
+    "id": "57",
+    "title": "Relación para √(a+bu)/u",
+    "latex": "\\int\\frac{\\sqrt{a+bu}}{u}\\,du=2\\sqrt{a+bu}+a\\int\\frac{du}{u\\sqrt{a+bu}}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["sqrt", "a+bu"],
+    "description": "Relación para integrar $\\sqrt{a+bu}/u$",
+    "examples": []
+  },
+  {
+    "id": "58",
+    "title": "Reducción de √(a+bu)/u²",
+    "latex": "\\int\\frac{\\sqrt{a+bu}}{u^{2}}\\,du=-\\frac{\\sqrt{a+bu}}{u}+\\frac{b}{2}\\int\\frac{du}{u\\sqrt{a+bu}}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["sqrt", "a+bu"],
+    "description": "Reducción de $\\sqrt{a+bu}/u^{2}$",
+    "examples": []
+  },
+  {
+    "id": "59",
+    "title": "Fórmula recursiva para uⁿ√(a+bu)",
+    "latex": "\\int u^{n}\\sqrt{a+bu}\\,du=\\frac{2}{b(2n+3)}\\left[u^{n}(a+bu)^{3/2}-na\\int u^{n-1}\\sqrt{a+bu}\\,du\\right]+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["recurrencia", "a+bu"],
+    "description": "Fórmula recursiva para $u^{n}\\sqrt{a+bu}$",
+    "examples": []
+  },
+  {
+    "id": "60",
+    "title": "Reducción recursiva para uⁿ/√(a+bu)",
+    "latex": "\\int\\frac{u^{n}du}{\\sqrt{a+bu}}=\\frac{2u^{n}\\sqrt{a+bu}}{b(2n+1)}-\\frac{2na}{b(2n+1)}\\int\\frac{u^{n-1}du}{\\sqrt{a+bu}}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["recurrencia", "a+bu"],
+    "description": "Reducción recursiva para $u^{n}/\\sqrt{a+bu}$",
+    "examples": []
+  },
+  {
+    "id": "61",
+    "title": "Reducción para integrales con uⁿ en denominador",
+    "latex": "\\int\\frac{du}{u^{n}\\sqrt{a+bu}}=-\\frac{\\sqrt{a+bu}}{a(n-1)u^{n-1}}-\\frac{b(2n-3)}{2a(n-1)}\\int\\frac{du}{u^{n-1}\\sqrt{a+bu}}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran a+bu (47-62)",
+    "tags": ["recurrencia", "a+bu"],
+    "description": "Reducción para integrales con $u^{n}$ en denominador",
+    "examples": []
+  },
+  {
+    "id": "62",
+    "title": "Integral de sen² u",
+    "latex": "\\int \\text{sen}^{2}u~du=\\frac{1}{2}u-\\frac{1}{4}\\text{sen}~2u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["sen²", "trigonometrica"],
+    "description": "Identidad para integrar $\\text{sen}^{2}u$",
+    "examples": []
+  },
+  {
+    "id": "63",
+    "title": "Integral de cos² u",
+    "latex": "\\int \\text{cos}^{2}u~du=\\frac{1}{2}u+\\frac{1}{4}\\text{sen}~2u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["cos²", "trigonometrica"],
+    "description": "Identidad para integrar $\\text{cos}^{2}u$",
+    "examples": []
+  },
+  {
+    "id": "64",
+    "title": "Integral de tan² u",
+    "latex": "\\int \\text{tan}^{2}u~du=\\text{tan}~u-u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["tan²", "trigonometrica"],
+    "description": "Integral de $\\text{tan}^{2}u$",
+    "examples": []
+  },
+  {
+    "id": "65",
+    "title": "Integral de cot² u",
+    "latex": "\\int \\text{cot}^{2}u~du=-\\text{cot}~u-u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["cot²", "trigonometrica"],
+    "description": "Integral de $\\text{cot}^{2}u$",
+    "examples": []
+  },
+  {
+    "id": "66",
+    "title": "Integral de sen³ u",
+    "latex": "\\int \\text{sen}^{3}u~du=-\\frac{1}{3}(2+\\text{sen}^{2}u)\\text{cos}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["sen³", "trigonometrica"],
+    "description": "Integral de $\\text{sen}^{3}u$",
+    "examples": []
+  },
+  {
+    "id": "67",
+    "title": "Integral de cos³ u",
+    "latex": "\\int \\text{cos}^{3}u~du=\\frac{1}{3}(2+\\text{cos}^{2}u)\\text{sen}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["cos³", "trigonometrica"],
+    "description": "Integral de $\\text{cos}^{3}u$",
+    "examples": []
+  },
+  {
+    "id": "68",
+    "title": "Integral de tan³ u",
+    "latex": "\\int \\text{tan}^{3}u~du=\\frac{1}{2}\\text{tan}^{2}u+\\ln|\\text{cos}~u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["tan³", "trigonometrica"],
+    "description": "Integral de $\\text{tan}^{3}u$",
+    "examples": []
+  },
+  {
+    "id": "69",
+    "title": "Integral de cot³ u",
+    "latex": "\\int \\text{cot}^{3}u~du=-\\frac{1}{2}\\text{cot}^{2}u-\\ln|\\text{sen}~u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["cot³", "trigonometrica"],
+    "description": "Integral de $\\text{cot}^{3}u$",
+    "examples": []
+  },
+  {
+    "id": "70",
+    "title": "Integral de sec³ u",
+    "latex": "\\int \\text{sec}^{3}u~du=\\frac{1}{2}\\text{sec}~u~\\text{tan}~u+\\frac{1}{2}\\ln|\\text{sec}~u+\\text{tan}~u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["sec³", "trigonometrica"],
+    "description": "Integral de $\\text{sec}^{3}u$",
+    "examples": []
+  },
+  {
+    "id": "71",
+    "title": "Integral de csc³ u",
+    "latex": "\\int \\text{csc}^{3}u~du=-\\frac{1}{2}\\text{csc}~u~\\text{cot}~u+\\frac{1}{2}\\ln|\\text{csc}~u-\\text{cot}~u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["csc³", "trigonometrica"],
+    "description": "Integral de $\\text{csc}^{3}u$",
+    "examples": []
+  },
+  {
+    "id": "72",
+    "title": "Reducción para ∫senⁿ u du",
+    "latex": "\\int \\text{sen}^{n}u~du=-\\frac{1}{n}\\text{sen}^{n-1}u~\\text{cos}~u+\\frac{n-1}{n}\\int \\text{sen}^{n-2}u~du",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["recurrencia", "senⁿ"],
+    "description": "Reducción para $\\int\\text{sen}^{n}u\\,du$",
+    "examples": []
+  },
+  {
+    "id": "73",
+    "title": "Reducción para ∫cosⁿ u du",
+    "latex": "\\int \\text{cos}^{n}u~du=\\frac{1}{n}\\text{cos}^{n-1}u~\\text{sen}~u+\\frac{n-1}{n}\\int \\text{cos}^{n-2}u~du",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["recurrencia", "cosⁿ"],
+    "description": "Reducción para $\\int\\text{cos}^{n}u\\,du$",
+    "examples": []
+  },
+  {
+    "id": "74",
+    "title": "Reducción para ∫tanⁿ u du",
+    "latex": "\\int \\text{tan}^{n}u~du=\\frac{1}{n-1}\\text{tan}^{n-1}u-\\int \\text{tan}^{n-2}u~du",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["recurrencia", "tanⁿ"],
+    "description": "Reducción para $\\int\\text{tan}^{n}u\\,du$",
+    "examples": []
+  },
+  {
+    "id": "75",
+    "title": "Reducción para ∫cotⁿ u du",
+    "latex": "\\int \\text{cot}^{n}u~du=\\frac{-1}{n-1}\\text{cot}^{n-1}u-\\int \\text{cot}^{n-2}u~du",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["recurrencia", "cotⁿ"],
+    "description": "Reducción para $\\int\\text{cot}^{n}u\\,du$",
+    "examples": []
+  },
+  {
+    "id": "76",
+    "title": "Reducción para ∫secⁿ u du",
+    "latex": "\\int \\text{sec}^{n}u~du=\\frac{1}{n-1}\\text{tan}~u~\\text{sec}^{n-2}u+\\frac{n-2}{n-1}\\int \\text{sec}^{n-2}u~du",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["recurrencia", "secⁿ"],
+    "description": "Reducción para $\\int\\text{sec}^{n}u\\,du$",
+    "examples": []
+  },
+  {
+    "id": "77",
+    "title": "Reducción para ∫cscⁿ u du",
+    "latex": "\\int \\text{csc}^{n}u~du=\\frac{-1}{n-1}\\text{cot}~u~\\text{csc}^{n-2}u+\\frac{n-2}{n-1}\\int \\text{csc}^{n-2}u~du",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["recurrencia", "cscⁿ"],
+    "description": "Reducción para $\\int\\text{csc}^{n}u\\,du$",
+    "examples": []
+  },
+  {
+    "id": "78",
+    "title": "Integral de sen au · sen bu",
+    "latex": "\\int \\text{sen}~au~\\text{sen}~bu~du=\\frac{\\text{sen}(a-b)u}{2(a-b)}-\\frac{\\text{sen}(a+b)u}{2(a+b)}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["prod", "trigonometrica"],
+    "description": "Integral de producto sen $au$ · sen $bu$ (identidad)",
+    "examples": []
+  },
+  {
+    "id": "79",
+    "title": "Integral de cos au · cos bu",
+    "latex": "\\int \\text{cos}~au~\\text{cos}~bu~du=\\frac{\\text{sen}(a-b)u}{2(a-b)}+\\frac{\\text{sen}(a+b)u}{2(a+b)}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["prod", "trigonometrica"],
+    "description": "Integral de producto cos $au$ · cos $bu$ (identidad)",
+    "examples": []
+  },
+  {
+    "id": "80",
+    "title": "Integral de sen au · cos bu",
+    "latex": "\\int \\text{sen}~au~\\text{cos}~bu~du=-\\frac{\\text{cos}(a-b)u}{2(a-b)}-\\frac{\\text{cos}(a+b)u}{2(a+b)}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["prod", "trigonometrica"],
+    "description": "Integral de producto sen $au$ · cos $bu$ (identidad)",
+    "examples": []
+  },
+  {
+    "id": "81",
+    "title": "Integral de u·sen u",
+    "latex": "\\int u~\\text{sen}~u~du=\\text{sen}~u-u~\\text{cos}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["integracion por partes", "trigonometrica"],
+    "description": "Integral de $u\\cdot\\text{sen}~u$",
+    "examples": []
+  },
+  {
+    "id": "82",
+    "title": "Integral de u·cos u",
+    "latex": "\\int u~\\text{cos}~u~du=\\text{cos}~u+u~\\text{sen}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["integracion por partes", "trigonometrica"],
+    "description": "Integral de $u\\cdot\\text{cos}~u$",
+    "examples": []
+  },
+  {
+    "id": "83",
+    "title": "Reducción para ∫uⁿ sen u du",
+    "latex": "\\int u^{n}\\text{sen}~u~du=-u^{n}\\text{cos}~u+n\\int u^{n-1}\\text{cos}~u~du",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["recurrencia", "trigonometrica"],
+    "description": "Reducción para $\\int u^{n}\\text{sen}~u\\,du$",
+    "examples": []
+  },
+  {
+    "id": "84",
+    "title": "Reducción para ∫uⁿ cos u du",
+    "latex": "\\int u^{n}\\text{cos}~u~du=u^{n}\\text{sen}~u-n\\int u^{n-1}\\text{sen}~u~du",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["recurrencia", "trigonometrica"],
+    "description": "Reducción para $\\int u^{n}\\text{cos}~u\\,du$",
+    "examples": []
+  },
+  {
+    "id": "85",
+    "title": "Reducción para ∫senᵐ u cosⁿ u du",
+    "latex": "\\int \\text{sen}^{m}u~\\text{cos}^{n}u~du=-\\frac{\\text{sen}^{m-1}u~\\text{cos}^{n+1}u}{n+m}+\\frac{m-1}{n+m}\\int \\text{sen}^{m-2}u~\\text{cos}^{n}u~du",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas (63-86)",
+    "tags": ["recurrencia", "trigonometrica"],
+    "description": "Reducción para $\\int \\text{sen}^{m}u~\\text{cos}^{n}u~du$",
+    "examples": []
+  },   {
+    "id": "86",
+    "title": "Integral de arcsen u",
+    "latex": "\\int \\text{sen}^{-1}u~du=u~\\text{sen}^{-1}u+\\sqrt{1-u^{2}}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas inversas (87-95)",
+    "tags": ["arcsin", "inversa"],
+    "description": "Integral de $\\text{sen}^{-1}u$",
+    "examples": []
+  },
+  {
+    "id": "87",
+    "title": "Integral de arccos u",
+    "latex": "\\int \\text{cos}^{-1}u~du=u~\\text{cos}^{-1}u-\\sqrt{1-u^{2}}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas inversas (87-95)",
+    "tags": ["arccos", "inversa"],
+    "description": "Integral de $\\text{cos}^{-1}u$",
+    "examples": []
+  },
+  {
+    "id": "88",
+    "title": "Integral de arctan u",
+    "latex": "\\int \\text{tan}^{-1}u~du=u~\\text{tan}^{-1}u-\\frac{1}{2}\\ln(1+u^{2})+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas inversas (87-95)",
+    "tags": ["arctan", "inversa"],
+    "description": "Integral de $\\text{tan}^{-1}u$",
+    "examples": []
+  },
+  {
+    "id": "89",
+    "title": "Integral de u·arcsen u",
+    "latex": "\\int u~\\text{sen}^{-1}u~du=\\frac{2u^{2}-1}{4}\\text{sen}^{-1}u+\\frac{u\\sqrt{1-u^{2}}}{4}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas inversas (87-95)",
+    "tags": ["arcsin", "inversa"],
+    "description": "Integral de $u\\text{sen}^{-1}u$",
+    "examples": []
+  },
+  {
+    "id": "90",
+    "title": "Integral de u·arccos u",
+    "latex": "\\int u~\\text{cos}^{-1}u~du=\\frac{2u^{2}-1}{4}\\text{cos}^{-1}u-\\frac{u\\sqrt{1-u^{2}}}{4}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas inversas (87-95)",
+    "tags": ["arccos", "inversa"],
+    "description": "Integral de $u\\text{cos}^{-1}u$",
+    "examples": []
+  },
+  {
+    "id": "91",
+    "title": "Integral de u·arctan u",
+    "latex": "\\int u~\\text{tan}^{-1}u~du=\\frac{u^{2}+1}{2}\\text{tan}^{-1}u-\\frac{u}{2}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas inversas (87-95)",
+    "tags": ["arctan", "inversa"],
+    "description": "Integral de $u\\text{tan}^{-1}u$",
+    "examples": []
+  },
+  {
+    "id": "92",
+    "title": "Reducción para ∫uⁿ arcsen u du",
+    "latex": "\\int u^{n}\\text{sen}^{-1}u~du=\\frac{1}{n+1}[u^{n+1}\\text{sen}^{-1}u-\\int\\frac{u^{n+1}du}{\\sqrt{1-u^{2}}}], n\\ne-1",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas inversas (87-95)",
+    "tags": ["recurrencia", "arcsin"],
+    "description": "Reducción para $\\int u^{n}\\text{sen}^{-1}u\\,du$",
+    "examples": []
+  },
+  {
+    "id": "93",
+    "title": "Reducción para ∫uⁿ arccos u du",
+    "latex": "\\int u^{n}\\text{cos}^{-1}u~du=\\frac{1}{n+1}[u^{n+1}\\text{cos}^{-1}u+\\int\\frac{u^{n+1}du}{\\sqrt{1-u^{2}}}], n\\ne-1",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas inversas (87-95)",
+    "tags": ["recurrencia", "arccos"],
+    "description": "Reducción para $\\int u^{n}\\text{cos}^{-1}u\\,du$",
+    "examples": []
+  },
+  {
+    "id": "94",
+    "title": "Reducción para ∫uⁿ arctan u du",
+    "latex": "\\int u^{n}\\text{tan}^{-1}u~du=\\frac{1}{n+1}[u^{n+1}\\text{tan}^{-1}u-\\int\\frac{u^{n+1}du}{1+u^{2}}], n\\ne-1",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas trigonométricas inversas (87-95)",
+    "tags": ["recurrencia", "arctan"],
+    "description": "Reducción para $\\int u^{n}\\text{tan}^{-1}u\\,du$",
+    "examples": []
+  },
+  {
+    "id": "96",
+    "title": "Reducción para ∫uⁿ eᵃˣ du",
+    "latex": "\\int u^{n}e^{ax}du=\\frac{1}{a}u^{n}e^{ax}-\\frac{n}{a}\\int u^{n-1}e^{ax}du",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas exponenciales y logarítmicas (96-102)",
+    "tags": ["recurrencia", "exponencial"],
+    "description": "Reducción para $\\int u^{n}e^{ax}\\,du$",
+    "examples": []
+  },
+
+  {
+    "id": "97",
+    "title": "Integral de eᵃˣ sen(bu)",
+    "latex": "\\int e^{ax}\\text{sen}~bu~du=\\frac{e^{ax}}{a^{2}+b^{2}}(a~\\text{sen}~bu-b~\\text{cos}~bu)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas exponenciales y logarítmicas (96-102)",
+    "tags": ["exponencial", "trigonometrica"],
+    "description": "Integral de $e^{ax}\\text{sen}(bu)$",
+    "examples": []
+  },
+  {
+    "id": "98",
+    "title": "Integral de eᵃˣ cos(bu)",
+    "latex": "\\int e^{ax}\\text{cos}~bu~du=\\frac{e^{ax}}{a^{2}+b^{2}}(a~\\text{cos}~bu+b~\\text{sen}~bu)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas exponenciales y logarítmicas (96-102)",
+    "tags": ["exponencial", "trigonometrica"],
+    "description": "Integral de $e^{ax}\\text{cos}(bu)$",
+    "examples": []
+  },
+  {
+    "id": "99",
+    "title": "Integral de ln u",
+    "latex": "\\int \\ln u~du=u\\ln u-u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas exponenciales y logarítmicas (96-102)",
+    "tags": ["log", "integral"],
+    "description": "Integral de ln $u$",
+    "examples": []
+  },
+  {
+    "id": "100",
+    "title": "Integral de uⁿ ln u",
+    "latex": "\\int u^{n}\\ln u~du=\\frac{u^{n+1}}{(n+1)^{2}}[(n+1)\\ln u-1]+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas exponenciales y logarítmicas (96-102)",
+    "tags": ["log", "recurrencia"],
+    "description": "Integral de $u^{n}\\ln u$",
+    "examples": []
+  },
+  {
+    "id": "101",
+    "title": "Integral de 1/(u ln u)",
+    "latex": "\\int\\frac{1}{u\\ln u}du=\\ln|\\ln u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas exponenciales y logarítmicas (96-102)",
+    "tags": ["log", "composicion"],
+    "description": "Integral de $1/(u\\ln u)$",
+    "examples": []
+  },
+  {
+    "id": "102",
+    "title": "Integral de senh u",
+    "latex": "\\int \\text{senh}~u~du=\\text{cosh}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas hiperbólicas (103-112)",
+    "tags": ["hiperbólica", "senh"],
+    "description": "Integral de senh $u$",
+    "examples": []
+  },
+  {
+    "id": "103",
+    "title": "Integral de cosh u",
+    "latex": "\\int \\text{cosh}~u~du=\\text{senh}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas hiperbólicas (103-112)",
+    "tags": ["hiperbólica", "cosh"],
+    "description": "Integral de cosh $u$",
+    "examples": []
+  },
+  {
+    "id": "104",
+    "title": "Integral de tanh u",
+    "latex": "\\int \\text{tanh}~u~du=\\ln \\text{cosh}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas hiperbólicas (103-112)",
+    "tags": ["hiperbólica", "tanh"],
+    "description": "Integral de tanh $u$",
+    "examples": []
+  },
+  {
+    "id": "105",
+    "title": "Integral de coth u",
+    "latex": "\\int \\text{coth}~u~du=\\ln|\\text{senh}~u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas hiperbólicas (103-112)",
+    "tags": ["hiperbólica", "coth"],
+    "description": "Integral de coth $u$",
+    "examples": []
+  },
+  {
+    "id": "106",
+    "title": "Integral de sech u",
+    "latex": "\\int \\text{sech}~u~du=\\text{tan}^{-1}|\\text{senh}~u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas hiperbólicas (103-112)",
+    "tags": ["hiperbólica", "sech"],
+    "description": "Integral de sech $u$",
+    "examples": []
+  },
+  {
+    "id": "107",
+    "title": "Integral de csch u",
+    "latex": "\\int \\text{csch}~u~du=\\ln|\\text{tanh}\\frac{1}{2}u|+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas hiperbólicas (103-112)",
+    "tags": ["hiperbólica", "csch"],
+    "description": "Integral de csch $u$",
+    "examples": []
+  },
+  {
+    "id": "108",
+    "title": "Integral de sech² u",
+    "latex": "\\int \\text{sech}^{2}u~du=\\text{tanh}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas hiperbólicas (103-112)",
+    "tags": ["hiperbólica", "sech²"],
+    "description": "Integral de $\\text{sech}^{2} u$",
+    "examples": []
+  },
+  {
+    "id": "109",
+    "title": "Integral de csch² u",
+    "latex": "\\int \\text{csch}^{2}u~du=-\\text{coth}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas hiperbólicas (103-112)",
+    "tags": ["hiperbólica", "csch²"],
+    "description": "Integral de $\\text{csch}^{2} u$",
+    "examples": []
+  },
+  {
+    "id": "110",
+    "title": "Integral de sech u · tanh u",
+    "latex": "\\int \\text{sech}~u~\\text{tanh}~u~du=-\\text{sech}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas hiperbólicas (103-112)",
+    "tags": ["hiperbólica", "sech", "tanh"],
+    "description": "Integral de sech $u$ · tanh $u$",
+    "examples": []
+  },
+  {
+    "id": "111",
+    "title": "Integral de csch u · coth u",
+    "latex": "\\int \\text{csch}~u~\\text{coth}~u~du=-\\text{csch}~u+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas hiperbólicas (103-112)",
+    "tags": ["hiperbólica", "csch", "coth"],
+    "description": "Integral de csch $u$ · coth $u$",
+    "examples": []
+  },
+  {
+    "id": "112",
+    "title": "Integral de √(2au-u²)",
+    "latex": "\\int\\sqrt{2au-u^{2}}\\,du=\\frac{u-a}{2}\\sqrt{2au-u^{2}}+\\frac{a^{2}}{2}\\text{cos}^{-1}\\left(\\frac{a-u}{a}\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(2au-u²), a>0 (113-120)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $\\sqrt{2au-u^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "113",
+    "title": "Integral de u√(2au-u²)",
+    "latex": "\\int u\\sqrt{2au-u^{2}}\\,du=\\frac{2u^{2}-au-3a^{2}}{6}\\sqrt{2au-u^{2}}+\\frac{a^{3}}{2}\\text{cos}^{-1}\\left(\\frac{a-u}{a}\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(2au-u²), a>0 (113-120)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $u\\sqrt{2au-u^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "114",
+    "title": "Integral de √(2au-u²)/u",
+    "latex": "\\int\\frac{\\sqrt{2au-u^{2}}}{u}\\,du=\\sqrt{2au-u^{2}}+a\\text{cos}^{-1}\\left(\\frac{a-u}{a}\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(2au-u²), a>0 (113-120)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $\\sqrt{2au-u^{2}}/u$",
+    "examples": []
+  },
+  {
+    "id": "115",
+    "title": "Integral de √(2au-u²)/u²",
+    "latex": "\\int\\frac{\\sqrt{2au-u^{2}}}{u^{2}}\\,du=-\\frac{2\\sqrt{2au-u^{2}}}{u}-\\text{cos}^{-1}\\left(\\frac{a-u}{a}\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(2au-u²), a>0 (113-120)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $\\sqrt{2au-u^{2}}/u^{2}$",
+    "examples": []
+  },
+  {
+    "id": "116",
+    "title": "Integral de 1/√(2au-u²)",
+    "latex": "\\int\\frac{du}{\\sqrt{2au-u^{2}}}=\\text{cos}^{-1}\\left(\\frac{a-u}{a}\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(2au-u²), a>0 (113-120)",
+    "tags": ["sqrt", "arccos"],
+    "description": "Integral de $1/\\sqrt{2au-u^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "117",
+    "title": "Integral de u/√(2au-u²)",
+    "latex": "\\int\\frac{u\\,du}{\\sqrt{2au-u^{2}}}=-\\sqrt{2au-u^{2}}+a\\text{cos}^{-1}\\left(\\frac{a-u}{a}\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(2au-u²), a>0 (113-120)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $u/\\sqrt{2au-u^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "118",
+    "title": "Integral de u²/√(2au-u²)",
+    "latex": "\\int\\frac{u^{2}du}{\\sqrt{2au-u^{2}}}=-\\frac{(u+3a)}{2}\\sqrt{2au-u^{2}}+\\frac{3a^{2}}{2}\\text{cos}^{-1}\\left(\\frac{a-u}{a}\\right)+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(2au-u²), a>0 (113-120)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $u^{2}/\\sqrt{2au-u^{2}}$",
+    "examples": []
+  },
+  {
+    "id": "119",
+    "title": "Integral de 1/(u√(2au-u²))",
+    "latex": "\\int\\frac{du}{u\\sqrt{2au-u^{2}}}=-\\frac{\\sqrt{2au-u^{2}}}{au}+C",
+    "category": "Tabla de Integrales",
+    "subsection": "Formas que involucran √(2au-u²), a>0 (113-120)",
+    "tags": ["sqrt", "algebrica"],
+    "description": "Integral de $1/(u\\sqrt{2au-u^{2}})$",
+    "examples": []
+  }
+]
+  

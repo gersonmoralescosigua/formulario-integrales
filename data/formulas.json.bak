@@ -1,0 +1,158 @@
+[
+  {
+    "id": "1",
+    "title": "Integral - identidad básica",
+    "latex": "\\int du = u + C",
+    "category": "Integrales Básicas y Exponenciales",
+    "subsection": "Fundamentos",
+    "tags": ["básica","constante"],
+    "description": "Integral de la diferencial simple.",
+    "examples": []
+  },
+  {
+  "id": "2",
+  "title": "Constante por diferencial",
+  "latex": "\\int a \\, du = au + C \\quad \\text{donde } a \\text{ es constante}",
+  "category": "Integrales Básicas y Exponenciales",
+  "subsection": "Constante",
+  "tags": ["básica","constante"],
+  "description": "Integral de una constante multiplicada por la diferencial.",
+  "examples": []
+}
+,
+  {
+    "id": "3",
+    "title": "Linealidad de la integral",
+    "latex": "\\int [f(u) + g(u)] \\\\du = \\\\int f(u) \\\\du + \\\\int g(u) \\\\du",
+    "category": "Integrales Básicas y Exponenciales",
+    "subsection": "Propiedades",
+    "tags": ["propiedad","linealidad"],
+    "description": "Linealidad: la integral distribuye sobre la suma.",
+    "examples": []
+  },
+  {
+    "id": "4",
+    "title": "Potencias",
+    "latex": "\\int u^n \\\\du = \\\\frac{u^{n+1}}{n+1} + C \\\\quad \\\\text{con } n \\\\neq -1",
+    "category": "Integrales Básicas y Exponenciales",
+    "subsection": "Potencias",
+    "tags": ["potencia","básica"],
+    "description": "Integral de una potencia con exponente n distinto de -1.",
+    "examples": [
+      {
+        "expr": "\\int x^2 dx",
+        "result": "\\frac{x^3}{3} + C"
+      }
+    ]
+  },
+  {
+    "id": "5",
+  "title": "Integral de 1/u",
+  "latex": "\\int \\frac{du}{u} = \\ln|u| + C",
+  "category": "Integrales Básicas y Exponenciales",
+  "subsection": "Logarítmica",
+  "tags": ["log","básica"],
+  "description": "Integral de 1/u que conduce al logaritmo natural.",
+  "examples": []
+  },
+  {
+    "id": "6",
+  "title": "Exponencial a^u",
+  "latex": "\\int a^u \\, du = \\frac{a^u}{\\ln a} + C \\quad \\text{donde } a > 0 \\text{ y } a \\neq 1",
+  "category": "Integrales Básicas y Exponenciales",
+  "subsection": "Exponenciales",
+  "tags": ["exponencial"],
+  "description": "Integral de una base a elevada a u.",
+  "examples": []
+  },
+  {
+    "id": "7",
+    "title": "Exponencial natural",
+    "latex": "\\int e^u \\\\du = e^u + C",
+    "category": "Integrales Básicas y Exponenciales",
+    "subsection": "Exponenciales",
+    "tags": ["e","exponencial"],
+    "description": "Integral de e^u es e^u.",
+    "examples": []
+  },
+  {
+    "id": "8",
+  "title": "Integral seno",
+  "latex": "\\int \\sin u \\, du = -\\cos u + C",
+  "category": "Integrales Trigonométricas",
+  "subsection": "Básicas",
+  "tags": ["seno","trigonométrica"],
+  "description": "Integral de seno.",
+  "examples": []
+  },
+  {
+    "id": "9",
+  "title": "Integral coseno",
+  "latex": "\\int \\cos u \\, du = \\sin u + C",
+  "category": "Integrales Trigonométricas",
+  "subsection": "Básicas",
+  "tags": ["coseno","trigonométrica"],
+  "description": "Integral de coseno.",
+  "examples": []
+  },
+  {
+    "id": "10",
+    "title": "Integral sec^2",
+    "latex": "\\int \\\\sec^2 u \\\\du = \\\\tan u + C",
+    "category": "Integrales Trigonométricas",
+    "subsection": "Básicas",
+    "tags": ["sec","tan","trigonométrica"],
+    "description": "Integral de sec^2 u.",
+    "examples": []
+  },
+  {
+    "id": "11",
+    "title": "Integral 1/sqrt(a^2 - u^2)",
+    "latex": "\\int \\\\frac{du}{\\\\sqrt{a^2 - u^2}} = \\\\sin^{-1} \\\\frac{u}{a} + C \\\\quad \\\\text{donde } a > 0",
+    "category": "Integrales con funciones inversas",
+    "subsection": "Inversas",
+    "tags": ["inversa","arcsin"],
+    "description": "Integral que conduce a la arcsin.",
+    "examples": []
+  },
+  {
+    "id": "12",
+    "title": "Integral 1/(a^2 + u^2)",
+    "latex": "\\int \\\\frac{du}{a^2 + u^2} = \\\\frac{1}{a} \\\\tan^{-1} \\\\frac{u}{a} + C \\\\quad \\\\text{donde } a \\\\neq 0",
+    "category": "Integrales con funciones inversas",
+    "subsection": "Inversas",
+    "tags": ["inversa","arctan"],
+    "description": "Integral que conduce a arctan.",
+    "examples": []
+  },
+  {
+    "id": "13",
+    "title": "Sinh y Cosh",
+    "latex": "\\int \\\\sinh u \\\\du = \\\\cosh u + C",
+    "category": "Integrales Hiperbólicas",
+    "subsection": "Básicas",
+    "tags": ["hiperbólica","sinh"],
+    "description": "Integral de sinh.",
+    "examples": []
+  },
+  {
+    "id": "14",
+    "title": "Cosh",
+    "latex": "\\int \\\\cosh u \\\\du = \\\\sinh u + C",
+    "category": "Integrales Hiperbólicas",
+    "subsection": "Básicas",
+    "tags": ["hiperbólica","cosh"],
+    "description": "Integral de cosh.",
+    "examples": []
+  },
+  {
+    "id": "15",
+    "title": "Identidad pitagórica (Trigonometría)",
+    "latex": "\\sin^2 \\theta + \\cos^2 \\theta = 1",
+    "category": "Fórmulas Fundamentales de Trigonometría",
+    "subsection": "Identidades",
+    "tags": ["identidad","pitagórica"],
+    "description": "Identidad trigonométrica fundamental.",
+    "examples": []
+  }
+]

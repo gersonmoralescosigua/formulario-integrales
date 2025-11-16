@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Formulario de Integrales - Cálculo 2</title>
+
+  <!-- Bootstrap (CDN rápido) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- KaTeX CSS (para render LaTeX) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="https://www.uvg.edu.gt/wp-content/uploads/logo-uvg-1.png" 
+             alt="logo" class="logo me-2" onerror="this.style.display='none'"/>        
+        <span class="brand-title">Formulario de Integrales - Cálculo 2</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <form id="search-form" class="d-flex ms-auto me-3" role="search" onsubmit="return false;">
+          <input id="search-input" class="form-control me-2" type="search" placeholder="Buscar por nombre, número o etiqueta" aria-label="Buscar">
+          <button id="search-btn" class="btn btn-success" type="button"><i class="bi bi-search"></i></button>
+        </form>
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="about.html"><i class="bi bi-person-circle"></i> Acerca</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main container -->
+  <div class="container-fluid mt-4">
+    <div class="row">
+      <!-- Sidebar -->
+      <aside id="sidebar" class="col-md-3 col-lg-2 d-none d-md-block sidebar">
+        <div class="sticky-top pt-3">
+          <!-- Búsqueda -->
+          <div class="mb-3">
+            <input id="sidebar-search-input" class="form-control form-control-sm" 
+                   placeholder="Buscar categorías o subsecciones..." />
+            <div class="d-flex gap-2 mt-2">
+              <button id="sidebar-search-btn" class="btn btn-sm btn-success flex-fill">Buscar</button>
+              <button id="sidebar-clear-btn" class="btn btn-sm btn-outline-secondary">Limpiar</button>
+            </div>
+          </div>
+
+          <hr>
+
+          <!-- Categorías dinámicas -->
+          <h6 class="sidebar-heading">Categorías</h6>
+          <div id="category-list" class="mb-3"></div>
+
+          <hr>
+
+          <!-- Favoritos -->
+          <h6 class="sidebar-heading">Favoritos</h6>
+          <div id="fav-list" class="small text-muted mb-3">(sin favoritos)</div>
+
+          <hr>
+
+          <!-- Acerca de -->
+          <div class="small text-muted">
+            <button id="about-btn" class="btn btn-sm btn-link px-0">Acerca de</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Modal Acerca de -->
+      <div class="modal fade" id="aboutModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title">Acerca del Formulario</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+              <h6 class="fw-bold mb-3">Descripción Técnica</h6>
+              <p class="mb-3">Este formulario reúne las principales técnicas y fórmulas empleadas en el cálculo integral, organizadas por categorías y enfocadas en su aplicación dentro del curso Cálculo 2.</p>
+              
+              <h6 class="fw-bold mb-2">Contexto Académico</h6>
+              <p class="mb-3 small">El contenido se desarrolla en el marco del curso Cálculo 2 de la Licenciatura en Tecnología de Sistemas Informáticos, donde se concluye el estudio del cálculo diferencial y se profundiza en el cálculo integral.</p>
+              
+              <h6 class="fw-bold mb-2">Funcionalidades</h6>
+              <ul class="small mb-3">
+                <li>Organización por técnicas y familias de integrales</li>
+                <li>Búsqueda por nombre, palabra clave o tipo de función</li>
+                <li>Marcado de fórmulas favoritas con persistencia</li>
+                <li>Vista optimizada para estudio e impresión</li>
+                <li>Navegación clara entre categorías y subtemas</li>
+              </ul>
+              
+              <h6 class="fw-bold mb-2">Acerca del Autor</h6>
+              <div class="small">
+                <p class="mb-1"><strong>Gerson Morales</strong></p>
+                <p class="mb-1">Estudiante de la Licenciatura en Tecnología de Sistemas Informáticos</p>
+                <p class="mb-1">Curso Cálculo 2, impartido por Ángel Recancoj</p>
+                <p class="mb-2">Universidad del Valle de Guatemala — Campus Altiplano, Guatemala</p>
+                <p class="mb-1">Email: <a href="mailto:gersonmls240@gmail.com">gersonmls240@gmail.com</a></p>
+                <p class="mb-0">GitHub: <a href="https://github.com/gersonmoraleskosigua" target="_blank">github.com/gersonmoraleskosigua</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <main class="col-12 col-md-9 col-lg-10 px-4">
+        <!-- Hero Section -->
+        <section class="hero p-4 mb-4 rounded-3 shadow-sm bg-white">
+          <div class="d-flex align-items-start gap-3">
+            <div class="hero-text">
+              <h1 class="h3">Formulario de Integrales - Cálculo 2</h1>
+              <p class="lead">Compendio organizado de fórmulas de integración utilizadas en Cálculo 2. Explora métodos, técnicas y resultados fundamentales del cálculo integral.</p>
+              <div class="mt-3">
+                <button class="btn btn-success me-2" onclick="document.getElementById('section-container').scrollIntoView({behavior: 'smooth'})">
+                  Explorar Fórmulas
+                </button>
+                <button class="btn btn-outline-secondary" id="print-btn">
+                  <i class="bi bi-printer"></i> Imprimir
+                </button>
+              </div>
+            </div>
+            <div class="ms-auto d-none d-lg-block hero-visual">
+              <div class="illustration">∫</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contenedor principal de secciones -->
+        <section id="section-container" class="mb-5">
+          <div class="text-center py-5">
+            <div class="spinner-border text-success" role="status">
+              <span class="visually-hidden">Cargando fórmulas...</span>
+            </div>
+            <p class="mt-3 text-muted">Cargando fórmulas...</p>
+          </div>
+        </section>
+
+        <!-- Grid de respaldo (oculto inicialmente) -->
+        <div id="formula-grid" style="display: none;"></div>
+
+        <!-- Footer -->
+        <footer class="mt-5 mb-4 text-muted small">
+          <div class="d-flex justify-content-between align-items-center">
+            <div>© 2025 — Formulario de Integrales</div>
+            <div>
+              <button class="btn btn-sm btn-link me-2" id="about-btn-footer">Acerca de</button>
+              <a href="#" class="text-muted" id="print-btn-footer">
+                <i class="bi bi-printer"></i> Imprimir
+              </a>
+            </div>
+          </div>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- KaTeX (scripts) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+
+  <!-- Bootstrap bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/katex-init.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Año actual en footer
+      document.getElementById('year').textContent = new Date().getFullYear();
+      
+      // Botón de impresión
+      document.getElementById('print-btn').addEventListener('click', function(e){ 
+        e.preventDefault(); 
+        window.print(); 
+      });
+      
+      document.getElementById('print-btn-footer').addEventListener('click', function(e){ 
+        e.preventDefault(); 
+        window.print(); 
+      });
+
+      // Botón acerca de en footer
+      document.getElementById('about-btn-footer').addEventListener('click', function() {
+        const modal = new bootstrap.Modal(document.getElementById('aboutModal'));
+        modal.show();
+      });
+    });
+  </script>
+</body>
+</html>
